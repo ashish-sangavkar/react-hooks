@@ -1,0 +1,26 @@
+[
+    {
+        "rollno":101,
+        "name":"Ashish Sangavkar",
+        "class":"First Year",
+        "mobile":9089786756
+    },
+    {
+        "rollno":102,
+        "name":"Akshay Malkar",
+        "class":"Second Year",
+        "mobile":9089786756
+    },
+    {
+        "rollno":103,
+        "name":"Ajay Sargar",
+        "class":"Third Year",
+        "mobile":9089786756
+    },
+    {
+        "rollno":104,
+        "name":"Sujal Patil",
+        "class":"Fourth Year",
+        "mobile":9089786756
+    }
+]
